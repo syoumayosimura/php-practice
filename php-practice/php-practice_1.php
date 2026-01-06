@@ -25,6 +25,8 @@ if ($device === "windows" || $device === "mac") {
 
 // Q5 条件分岐-2 三項演算子
 
+$age = 20;
+echo ($age >= 18) ? "成人です。" : "未成年です。";
 
 // Q6 配列
 
