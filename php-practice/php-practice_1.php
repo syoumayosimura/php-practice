@@ -35,6 +35,23 @@ echo "{$kantou[3]}県と{$kantou[4]}県は関東地方の都道府県です。";
 
 // Q7 連想配列-1
 
+$kantouKenchoShozaichi = [
+    "東京" => "新宿区",
+    "神奈川" => "横浜市",
+    "千葉" => "千葉市",
+    "埼玉" => "さいたま市",
+    "栃木" => "宇都宮市",
+    "群馬" => "前橋市",
+    "茨城" => "水戸市",
+];
+
+echo "{$kantouKenchoShozaichi['東京']}\n";
+echo "{$kantouKenchoShozaichi['神奈川']}\n";
+echo "{$kantouKenchoShozaichi['千葉']}\n";
+echo "{$kantouKenchoShozaichi['埼玉']}\n";
+echo "{$kantouKenchoShozaichi['栃木']}\n";
+echo "{$kantouKenchoShozaichi['群馬']}\n";
+echo "{$kantouKenchoShozaichi['茨城']}\n";
 
 // Q8 連想配列-2
 
