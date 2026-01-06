@@ -55,6 +55,7 @@ echo "{$kantouKenchoShozaichi['茨城']}\n";
 
 // Q8 連想配列-2
 
+echo "埼玉県の県庁所在地は{$kantouKenchoShozaichi['埼玉']}です。";
 
 // Q9 連想配列-3
 
