@@ -11,6 +11,8 @@ echo $num / 2;
 
 // Q3 日付操作
 
+$date = date("Y年m月d日 H時i分s秒");
+echo "現在時刻は、{$date}です。";
 
 // Q4 条件分岐-1 if文
 
