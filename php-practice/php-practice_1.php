@@ -93,6 +93,16 @@ echo "{$price}の税込価格は{$taxInPrice}円です。";
 
 // Q12 関数とif文
 
+function distinguishNumber($number) {
+    if ($number % 2 === 0) {
+        return "{$number}は偶数です。\n";
+    } else {
+        return "{$number}は奇数です。\n";
+    }
+}
+
+echo distinguishNumber(11);
+echo distinguishNumber(24);
 
 // Q13 関数とswitch文
 
