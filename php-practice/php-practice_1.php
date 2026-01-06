@@ -72,6 +72,12 @@ foreach ($kantouKenchoShozaichi as $prefecture => $capitalLocation) {
 
 // Q10 関数-1
 
+function hello($name) {
+  return "{$name}さん、こんにちは。\n";
+}
+
+echo hello("金谷");
+echo hello("安藤");
 
 // Q11 関数-2
 
