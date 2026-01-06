@@ -59,6 +59,16 @@ echo "埼玉県の県庁所在地は{$kantouKenchoShozaichi['埼玉']}です。"
 
 // Q9 連想配列-3
 
+$kantouKenchoShozaichi["愛知"] = "名古屋市";
+$kantouKenchoShozaichi["大阪"] = "大阪市";
+
+foreach ($kantouKenchoShozaichi as $prefecture => $capitalLocation) {
+    if ($prefecture === "東京" || $prefecture === "神奈川" || $prefecture === "千葉" || $prefecture === "埼玉" || $prefecture === "栃木" || $prefecture === "群馬" || $prefecture === "茨城") {
+        echo "{$prefecture}県の県庁所在地は、{$capitalLocation}です。\n";
+    } else {
+        echo "{$prefecture}は関東地方ではありません。\n";
+    }
+}
 
 // Q10 関数-1
 
