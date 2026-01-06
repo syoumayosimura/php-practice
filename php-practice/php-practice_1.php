@@ -81,6 +81,15 @@ echo hello("安藤");
 
 // Q11 関数-2
 
+function calcTaxInPrice($price) {
+    $taxRate = 0.1;
+    $taxInPrice = $price * (1 + $taxRate);
+    return round($taxInPrice);
+}
+
+$price = 1000;
+$taxInPrice = calcTaxInPrice($price);
+echo "{$price}の税込価格は{$taxInPrice}円です。";
 
 // Q12 関数とif文
 
