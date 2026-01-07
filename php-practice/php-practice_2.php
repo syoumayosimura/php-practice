@@ -59,16 +59,17 @@ class Student
         $this->studentName = $name;
     }
 
-    public function attend()
+    public function attend($subject)
     {
-        echo "授業に出席しました。";
+        echo "{$this->studentName}が{$subject}の授業に出席しました。学歴番号：{$this->studentId}\n";
     }
 }
 $student1 = new Student(1, '吉村');
-echo "学籍番号{$student1->studentId}の生徒は{$student1->studentName}です。";
+echo "学籍番号{$student1->studentId}の生徒は{$student1->studentName}です。\n";
 
 // Q4 オブジェクト-2
 
+$student1->attend('PHP');
 
 // Q5 定義済みクラス
 ?>
