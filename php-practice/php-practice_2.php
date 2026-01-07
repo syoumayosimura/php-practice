@@ -48,6 +48,24 @@ var_dump($personalInfos);
 
 // Q3 オブジェクト-1
 
+class Student
+{
+    public $studentId;
+    public $studentName;
+
+    public function __construct($id, $name)
+    {
+        $this->studentId = $id;
+        $this->studentName = $name;
+    }
+
+    public function attend()
+    {
+        echo "授業に出席しました。";
+    }
+}
+$student1 = new Student(1, '吉村');
+echo "学籍番号{$student1->studentId}の生徒は{$student1->studentName}です。";
 
 // Q4 オブジェクト-2
 
