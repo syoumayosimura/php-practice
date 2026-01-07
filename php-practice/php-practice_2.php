@@ -72,4 +72,15 @@ echo "学籍番号{$student1->studentId}の生徒は{$student1->studentName}で�
 $student1->attend('PHP');
 
 // Q5 定義済みクラス
+
+// 一か月前の日付を取得
+$oneMonthAgo = new DateTime();
+$oneMonthAgo->modify('-1 month');
+echo $oneMonthAgo->format('Y-m-d') . "\n";
+
+//今日の日付と1992年4月25日との日付の差を取得
+$today = new DateTime();
+$anniversary = new DateTime('1992-04-25');
+$interval = $today->diff($anniversary);
+echo "あの日から{$interval->days}日経過しまいた。";
 ?>
